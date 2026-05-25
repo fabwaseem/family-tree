@@ -1,26 +1,32 @@
 import { PageHeader } from "@/components/dashboard/page-header";
-import { customerColumns } from "@/components/dashboard/tables/customer-columns";
-import { DataTable } from "@/components/data-table/data-table";
-import { Button } from "@/components/ui/button";
-import { customers } from "@/lib/dashboard/data";
-import { getDashboardMetadata } from "@/lib/seo/pages";
-
-export const metadata = getDashboardMetadata("customers");
+import {
+  Card,
+  CardContent,
+  CardDescription,
+  CardHeader,
+  CardTitle,
+} from "@/components/ui/card";
 
 export default function CustomersPage() {
   return (
     <>
       <PageHeader
-        title="Customers"
-        description="View customer profiles and purchase history."
-        actions={<Button>Import</Button>}
+        title="Collaborators"
+        description="People you've invited to contribute."
       />
-      <DataTable
-        columns={customerColumns}
-        data={customers}
-        searchKey="name"
-        searchPlaceholder="Search customers…"
-      />
+      <Card>
+        <CardHeader>
+          <CardTitle>Coming soon</CardTitle>
+          <CardDescription>
+            Manage family members and collaborators who can view and edit your tree.
+          </CardDescription>
+        </CardHeader>
+        <CardContent>
+          <p className="text-sm text-muted-foreground">
+            This feature is under development.
+          </p>
+        </CardContent>
+      </Card>
     </>
   );
 }

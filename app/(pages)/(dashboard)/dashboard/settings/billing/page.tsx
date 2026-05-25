@@ -27,11 +27,11 @@ export default function SettingsBillingPage() {
           </CardHeader>
           <CardContent className="space-y-4">
             <div className="flex items-center justify-between">
-              <span className="font-heading text-2xl font-semibold">$49/mo</span>
-              <Badge>Pro</Badge>
+              <span className="font-heading text-2xl font-semibold">$9/mo</span>
+              <Badge>Family</Badge>
             </div>
             <p className="text-sm text-muted-foreground">
-              Unlimited products, advanced analytics, and priority support.
+              Unlimited family members, collaborative editing, and priority support.
             </p>
             <Button variant="outline">Change plan</Button>
           </CardContent>

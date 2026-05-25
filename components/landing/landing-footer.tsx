@@ -1,9 +1,9 @@
 import Link from "next/link";
-import { RocketLaunchIcon } from "@phosphor-icons/react/ssr";
+import { TreeStructureIcon } from "@phosphor-icons/react/ssr";
 
-const brandName = "LaunchKit";
+const brandName = "Kinora";
 
-const repoUrl = "https://github.com/fabwaseem/nextjs-saas-starter";
+const repoUrl = "https://github.com/fabwaseem/kinora";
 
 const footerLinks = [
   { label: "GitHub", href: repoUrl },
@@ -12,7 +12,7 @@ const footerLinks = [
   { label: "Discussions", href: `${repoUrl}/discussions` },
 ];
 
-const copyright = `© ${new Date().getFullYear()} LaunchKit. MIT License.`;
+const copyright = `© ${new Date().getFullYear()} Kinora. All rights reserved.`;
 
 export function LandingFooter() {
   return (
@@ -25,7 +25,7 @@ export function LandingFooter() {
               className="flex items-center gap-2 font-heading text-lg font-semibold text-foreground"
             >
               <span className="flex size-8 items-center justify-center rounded-lg bg-primary text-primary-foreground">
-                <RocketLaunchIcon className="size-4" weight="fill" />
+                <TreeStructureIcon className="size-4" weight="fill" />
               </span>
               {brandName}
             </Link>

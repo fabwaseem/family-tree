@@ -20,35 +20,33 @@ export default function SettingsGeneralPage() {
     <>
       <PageHeader
         title="General settings"
-        description="Store profile and default preferences."
+        description="Profile and default preferences."
       />
       <Card>
         <CardHeader>
-          <CardTitle>Store details</CardTitle>
-          <CardDescription>Information shown on invoices and emails</CardDescription>
+          <CardTitle>Account details</CardTitle>
+          <CardDescription>
+            Information shown on your profile and shared trees
+          </CardDescription>
         </CardHeader>
         <CardContent className="grid gap-4 sm:grid-cols-2">
           <div className="space-y-2 sm:col-span-2">
-            <Label htmlFor="storeName">Store name</Label>
-            <Input id="storeName" defaultValue="LaunchKit Commerce" />
+            <Label htmlFor="storeName">Display name</Label>
+            <Input id="storeName" defaultValue="My Family Tree" />
           </div>
           <div className="space-y-2">
-            <Label htmlFor="supportEmail">Support email</Label>
-            <Input
-              id="supportEmail"
-              type="email"
-              defaultValue="support@launchkit.app"
-            />
+            <Label htmlFor="supportEmail">Contact email</Label>
+            <Input id="supportEmail" type="email" defaultValue="support@kinora.app" />
           </div>
           <div className="space-y-2">
-            <Label htmlFor="currency">Currency</Label>
-            <Input id="currency" defaultValue="USD" />
+            <Label htmlFor="currency">Timezone</Label>
+            <Input id="currency" defaultValue="UTC" />
           </div>
           <div className="space-y-2 sm:col-span-2">
             <Label htmlFor="description">Description</Label>
             <Textarea
               id="description"
-              defaultValue="Modern SaaS commerce starter powered by LaunchKit."
+              defaultValue="Our family tree, built and maintained with Kinora."
               rows={3}
             />
           </div>

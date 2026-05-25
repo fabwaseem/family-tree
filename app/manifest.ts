@@ -13,6 +13,6 @@ export default function manifest(): MetadataRoute.Manifest {
     theme_color: "#09090b",
     lang: "en",
     orientation: "portrait-primary",
-    categories: ["business", "productivity"],
+    categories: ["lifestyle", "social"],
   };
 }

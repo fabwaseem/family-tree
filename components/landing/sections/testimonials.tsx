@@ -5,31 +5,31 @@ import { QuotesIcon } from "@phosphor-icons/react";
 import { HoverLift, MotionItem, Stagger } from "../motion";
 import { SectionHeader } from "../section-header";
 
-const sectionTitle = "Built by developers, for developers";
+const sectionTitle = "Loved by families everywhere";
 const sectionDescription =
-  "See what builders are saying about shipping with LaunchKit.";
+  "See how families are using Kinora to preserve their history and strengthen their bonds.";
 
 const testimonials = [
   {
     quote:
-      "I went from idea to deployed SaaS in a weekend. Auth, dashboard, landing page — all done. I just added my business logic.",
+      "I finally documented my grandmother's stories before they were lost. Kinora made it so easy to build our tree and attach her photos and memories.",
     author: "Sarah Chen",
-    role: "Indie hacker",
-    company: "Nexus Labs",
+    role: "Family historian",
+    company: "3 generations documented",
   },
   {
     quote:
-      "The best Next.js starter I've used. TypeScript strict mode, Prisma, shadcn — the stack is exactly what I'd pick myself.",
+      "We discovered relatives we never knew we had! The visual tree builder is beautiful and intuitive — even my parents could use it.",
     author: "Marcus Webb",
-    role: "Senior Frontend Engineer",
-    company: "Flowstack",
+    role: "Genealogy enthusiast",
+    company: "200+ family members mapped",
   },
   {
     quote:
-      "Saved me weeks of setup. ESLint, Prettier, Husky, commitlint, CI — all the boring-but-critical stuff is already there.",
+      "Our entire extended family collaborates on our tree now. Kinora brought us closer together by helping us understand where we came from.",
     author: "Elena Rodriguez",
-    role: "Fullstack Developer",
-    company: "Vaultify",
+    role: "Family reunion organizer",
+    company: "5 family branches connected",
   },
 ];
 

@@ -52,7 +52,7 @@ export function RegisterForm() {
   return (
     <AuthShell
       title="Create your account"
-      description="Start building with LaunchKit in minutes"
+      description="Start building your family tree with Kinora"
     >
       <form onSubmit={onSubmit} noValidate>
         <FieldGroup className="gap-5">

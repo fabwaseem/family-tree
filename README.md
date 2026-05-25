@@ -1,6 +1,6 @@
-# LaunchKit
+# Kinora
 
-A production-ready Next.js 16 starter template for building SaaS applications. Comes with authentication, a commerce dashboard, landing page, SEO infrastructure, and batteries-included developer tooling.
+A modern family tree application that helps you build, visualize, and share your family history. Capture stories, preserve memories, and connect generations — all in one beautiful workspace.
 
 ## Tech Stack
 
@@ -19,14 +19,14 @@ A production-ready Next.js 16 starter template for building SaaS applications. C
 - Landing page with hero, features, pricing, testimonials, FAQ sections
 - Authentication (login, register, forgot/reset password, Google OAuth)
 - Dashboard with sidebar navigation, stats, charts, data tables
+- Visual family tree builder
+- Family member profiles with photos and stories
+- Collaborative editing with privacy controls
 - Route protection via proxy middleware
 - Full SEO setup (metadata, sitemap, robots.txt, OG images, JSON-LD, PWA manifest)
 - Error boundaries at every route group
 - Dark/light theme toggle
 - Accessibility (skip links, semantic HTML, keyboard navigation)
-- Structured logging and error monitoring placeholders
-- Email transport abstraction
-- API rate limiting utility
 
 ## Quick Start
 
@@ -40,7 +40,7 @@ A production-ready Next.js 16 starter template for building SaaS applications. C
 ```bash
 # Clone the repository
 git clone <your-repo-url>
-cd launchkit
+cd kinora
 
 # Install dependencies
 npm install

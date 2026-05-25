@@ -1,9 +1,9 @@
 import { createPageMetadata } from "@/lib/seo/metadata";
 
 export const homeMetadata = createPageMetadata({
-  title: "Modern SaaS platform to grow your product",
+  title: "Build your family tree and connect generations",
   description:
-    "Ship faster with LaunchKit — analytics, commerce tools, automation, and enterprise-grade security in one workspace.",
+    "Kinora helps you map your ancestry, preserve family stories, and discover connections across generations — all in one beautiful workspace.",
   path: "/",
 });
 
@@ -11,22 +11,22 @@ const authPages = {
   login: {
     title: "Sign in",
     description:
-      "Sign in to your LaunchKit account to access your dashboard and workspace.",
+      "Sign in to your Kinora account to access your family tree and dashboard.",
     path: "/login",
   },
   register: {
     title: "Create account",
-    description: "Create your LaunchKit account and start building in minutes.",
+    description: "Create your Kinora account and start building your family tree.",
     path: "/register",
   },
   "forgot-password": {
     title: "Forgot password",
-    description: "Reset your LaunchKit account password securely via email.",
+    description: "Reset your Kinora account password securely via email.",
     path: "/forgot-password",
   },
   "reset-password": {
     title: "Reset password",
-    description: "Choose a new password for your LaunchKit account.",
+    description: "Choose a new password for your Kinora account.",
     path: "/reset-password",
   },
 } as const;
@@ -42,57 +42,40 @@ const dashboardPages = {
   overview: {
     title: "Dashboard overview",
     description:
-      "Monitor store performance, revenue, and key commerce metrics at a glance.",
+      "View your family tree stats, recent activity, and key insights at a glance.",
     path: "/dashboard",
   },
   analytics: {
     title: "Analytics",
-    description: "Track traffic, conversions, and revenue trends across your store.",
+    description:
+      "Explore family demographics, generational insights, and tree growth over time.",
     path: "/dashboard/analytics",
   },
-  orders: {
-    title: "Orders",
-    description: "View and manage customer orders, fulfillment status, and payments.",
-    path: "/dashboard/orders",
+  tree: {
+    title: "Family Tree",
+    description:
+      "View and edit your interactive family tree with the visual tree builder.",
+    path: "/dashboard/tree",
   },
-  products: {
-    title: "Products",
-    description: "Manage your product catalog, pricing, and availability.",
-    path: "/dashboard/products",
-  },
-  customers: {
-    title: "Customers",
-    description: "Browse customer profiles, segments, and lifetime value insights.",
-    path: "/dashboard/customers",
-  },
-  inventory: {
-    title: "Inventory",
-    description: "Track stock levels, warehouses, and low-inventory alerts.",
-    path: "/dashboard/inventory",
-  },
-  promotions: {
-    title: "Promotions",
-    description: "Create and manage discount codes, campaigns, and promotional offers.",
-    path: "/dashboard/promotions",
-  },
-  checkout: {
-    title: "Checkout",
-    description: "Configure checkout flows, payment methods, and conversion settings.",
-    path: "/dashboard/checkout",
+  members: {
+    title: "Members",
+    description:
+      "Browse and manage all family members, their profiles, and connections.",
+    path: "/dashboard/members",
   },
   "settings-general": {
     title: "General settings",
-    description: "Update store profile, branding, and regional preferences.",
+    description: "Update your profile, display preferences, and account details.",
     path: "/dashboard/settings/general",
   },
   "settings-billing": {
     title: "Billing settings",
-    description: "Manage subscription plans, invoices, and payment details.",
+    description: "Manage your subscription plan, invoices, and payment details.",
     path: "/dashboard/settings/billing",
   },
   "settings-team": {
     title: "Team settings",
-    description: "Invite teammates and manage roles and permissions.",
+    description: "Invite family members to collaborate and manage their permissions.",
     path: "/dashboard/settings/team",
   },
 } as const;

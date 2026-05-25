@@ -26,7 +26,7 @@ function getTrustedOrigins() {
 }
 
 export const auth = betterAuth({
-  appName: "LaunchKit",
+  appName: "Kinora",
   database: prismaAdapter(prisma, {
     provider: "postgresql",
   }),
@@ -56,7 +56,7 @@ export const auth = betterAuth({
     sendResetPassword: async ({ user, url }) => {
       await sendEmail({
         to: user.email,
-        subject: "Reset your LaunchKit password",
+        subject: "Reset your Kinora password",
         html: `<p>Hi ${user.name},</p><p>Click <a href="${url}">here</a> to reset your password.</p><p>If you didn't request this, you can safely ignore this email.</p>`,
         text: `Hi ${user.name},\n\nReset your password: ${url}\n\nIf you didn't request this, ignore this email.`,
       });

@@ -6,9 +6,9 @@ import {
   CurrencyDollarIcon,
   ListIcon,
   QuestionIcon,
-  RocketLaunchIcon,
   SparkleIcon,
   StepsIcon,
+  TreeStructureIcon,
 } from "@phosphor-icons/react";
 
 import { ModeToggle } from "@/components/common/theme-toggle";
@@ -21,8 +21,8 @@ import { scrollToSection, useActiveSection } from "@/hooks/use-active-section";
 import { useSession } from "@/lib/auth-client";
 import { cn } from "@/lib/utils";
 
-const brandName = "LaunchKit";
-const brandTagline = "Open-source Next.js SaaS starter";
+const brandName = "Kinora";
+const brandTagline = "Map your roots, connect your family";
 
 const navLinks = [
   { label: "Features", href: "#features", icon: SparkleIcon },
@@ -96,7 +96,7 @@ export function LandingNavbar() {
           className="flex min-w-0 items-center gap-2 font-heading text-base font-semibold text-foreground sm:text-lg"
         >
           <span className="flex size-8 shrink-0 items-center justify-center rounded-lg bg-primary text-primary-foreground">
-            <RocketLaunchIcon className="size-4" weight="fill" />
+            <TreeStructureIcon className="size-4" weight="fill" />
           </span>
           <span className="truncate">{brandName}</span>
         </Link>
@@ -164,7 +164,7 @@ export function LandingNavbar() {
                   className="relative flex items-center gap-3"
                 >
                   <span className="flex size-10 items-center justify-center rounded-xl bg-primary text-primary-foreground shadow-sm">
-                    <RocketLaunchIcon className="size-5" weight="fill" />
+                    <TreeStructureIcon className="size-5" weight="fill" />
                   </span>
                   <span>
                     <span className="block font-heading text-lg font-semibold text-foreground">

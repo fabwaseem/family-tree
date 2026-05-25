@@ -1,28 +1,28 @@
 /** Shared FAQ copy — keep in sync with visible landing content for JSON-LD. */
 export const faqItems = [
   {
-    question: "Is LaunchKit really free?",
+    question: "Is Kinora free to use?",
     answer:
-      "Yes. LaunchKit is MIT licensed and completely free to use for personal projects, startups, and commercial products.",
+      "Yes! Kinora offers a generous free plan that lets you build a family tree with up to 50 members. Upgrade anytime for unlimited members and advanced features.",
   },
   {
-    question: "What's included in the starter?",
+    question: "How many family members can I add?",
     answer:
-      "Authentication (email + Google OAuth), a commerce dashboard, landing page, Prisma + PostgreSQL, SEO, dark mode, Playwright e2e tests, CI pipeline, Docker support, and full DX tooling.",
+      "The free plan supports up to 50 family members. The Family and Heritage plans offer unlimited members, so your tree can grow as large as your family.",
   },
   {
-    question: "What tech stack does it use?",
+    question: "Can my family members collaborate on the tree?",
     answer:
-      "Next.js 16 (App Router), React 19, TypeScript (strict), Prisma ORM, Better Auth, shadcn/ui, Tailwind CSS v4, and Framer Motion.",
+      "Absolutely! Invite relatives to your tree so they can add their own details, photos, and stories. You control who can view and edit.",
   },
   {
-    question: "Can I use it for commercial projects?",
+    question: "Is my family data private and secure?",
     answer:
-      "Absolutely. The MIT license allows unrestricted commercial use. No attribution required.",
+      "Your data is private by default. We use encryption in transit and at rest. You have full control over sharing settings for every branch of your tree.",
   },
   {
-    question: "How do I deploy it?",
+    question: "Can I export my family tree?",
     answer:
-      "Push to Vercel for zero-config deployment, use the included Dockerfile for Docker/Kubernetes, or run npm run build && npm run start on any Node.js host.",
+      "Yes. You can export your tree as a PDF, image, or GEDCOM file (the standard genealogy format) compatible with other genealogy tools.",
   },
 ] as const;

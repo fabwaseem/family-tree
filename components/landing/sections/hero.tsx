@@ -1,28 +1,27 @@
 "use client";
 
 import Link from "next/link";
-import { ArrowRightIcon, GithubLogoIcon } from "@phosphor-icons/react";
+import { ArrowRightIcon, TreeStructureIcon } from "@phosphor-icons/react";
 import { motion, useReducedMotion } from "framer-motion";
 
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { FadeInUp, MotionItem, Stagger } from "../motion";
 
-const brandName = "LaunchKit";
-const repoUrl = "https://github.com/fabwaseem/nextjs-saas-starter";
+const brandName = "Kinora";
 
 const hero = {
-  badge: "Free & open source",
-  title: "The Next.js starter to",
-  titleHighlight: "ship your SaaS faster",
+  badge: "Your family story starts here",
+  title: "Build your family tree and",
+  titleHighlight: "connect generations",
   description:
-    "An open-source, production-ready Next.js starter with auth, dashboard, landing page, Prisma, and all the tooling you need — so you can focus on building your product.",
-  primaryCta: { label: "Get started", href: "/register" },
-  secondaryCta: { label: "Star on GitHub", href: repoUrl },
+    "Kinora helps you map your ancestry, preserve family stories, and discover connections across generations — all in a beautifully designed, easy-to-use workspace.",
+  primaryCta: { label: "Start your tree", href: "/register" },
+  secondaryCta: { label: "See how it works", href: "#how-it-works" },
   stats: [
-    { value: "Next.js", label: "App Router" },
-    { value: "100%", label: "TypeScript" },
-    { value: "MIT", label: "License" },
+    { value: "∞", label: "Family Members" },
+    { value: "Visual", label: "Tree Builder" },
+    { value: "Free", label: "To Start" },
   ],
 };
 
@@ -76,15 +75,9 @@ export function HeroSection() {
                 variant="outline"
                 className="h-11 w-full sm:w-auto"
                 nativeButton={false}
-                render={
-                  <a
-                    href={hero.secondaryCta.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  />
-                }
+                render={<Link href={hero.secondaryCta.href} />}
               >
-                <GithubLogoIcon className="size-5 shrink-0" weight="fill" />
+                <TreeStructureIcon className="size-5 shrink-0" weight="duotone" />
                 {hero.secondaryCta.label}
               </Button>
             </div>

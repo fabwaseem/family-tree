@@ -10,7 +10,7 @@ export function LogosSection() {
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <FadeIn>
           <p className="mb-6 text-center text-xs font-medium text-muted-foreground sm:mb-8 sm:text-sm">
-            Built with the best tools in the ecosystem
+            Powered by modern, reliable technology
           </p>
           <ul className="grid grid-cols-2 place-items-center gap-x-6 gap-y-5 sm:flex sm:flex-wrap sm:justify-center sm:gap-x-10 sm:gap-y-6">
             {logos.map((name) => (

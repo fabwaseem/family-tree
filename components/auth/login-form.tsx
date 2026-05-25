@@ -53,7 +53,7 @@ export function LoginForm() {
   });
 
   return (
-    <AuthShell title="Welcome back" description="Sign in to your LaunchKit account">
+    <AuthShell title="Welcome back" description="Sign in to your Kinora account">
       <form onSubmit={onSubmit} noValidate>
         <FieldGroup className="gap-5">
           <GoogleSignInButton />

@@ -1,26 +1,32 @@
 import { PageHeader } from "@/components/dashboard/page-header";
-import { productColumns } from "@/components/dashboard/tables/product-columns";
-import { DataTable } from "@/components/data-table/data-table";
-import { Button } from "@/components/ui/button";
-import { products } from "@/lib/dashboard/data";
-import { getDashboardMetadata } from "@/lib/seo/pages";
-
-export const metadata = getDashboardMetadata("products");
+import {
+  Card,
+  CardContent,
+  CardDescription,
+  CardHeader,
+  CardTitle,
+} from "@/components/ui/card";
 
 export default function ProductsPage() {
   return (
     <>
       <PageHeader
-        title="Products"
-        description="Catalog, pricing, and inventory for your store."
-        actions={<Button>Add product</Button>}
+        title="Media library"
+        description="Photos and documents for your family tree."
       />
-      <DataTable
-        columns={productColumns}
-        data={products}
-        searchKey="name"
-        searchPlaceholder="Search products…"
-      />
+      <Card>
+        <CardHeader>
+          <CardTitle>Coming soon</CardTitle>
+          <CardDescription>
+            Upload and manage photos, documents, and media attached to family members.
+          </CardDescription>
+        </CardHeader>
+        <CardContent>
+          <p className="text-sm text-muted-foreground">
+            This feature is under development.
+          </p>
+        </CardContent>
+      </Card>
     </>
   );
 }

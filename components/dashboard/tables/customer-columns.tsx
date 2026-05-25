@@ -4,16 +4,16 @@ import type { ColumnDef } from "@tanstack/react-table";
 
 import { DataTableColumnHeader } from "@/components/data-table/data-table-column-header";
 import { StatusBadge } from "@/components/data-table/status-badge";
-import type { Customer } from "@/lib/dashboard/data";
+import type { FamilyMember } from "@/lib/dashboard/data";
 
-export const customerColumns: ColumnDef<Customer>[] = [
+export const familyMemberColumns: ColumnDef<FamilyMember>[] = [
   {
     accessorKey: "name",
-    header: ({ column }) => <DataTableColumnHeader column={column} title="Customer" />,
+    header: ({ column }) => <DataTableColumnHeader column={column} title="Name" />,
     cell: ({ row }) => (
       <div>
         <p className="font-medium">{row.getValue("name")}</p>
-        <p className="text-xs text-muted-foreground">{row.original.email}</p>
+        <p className="text-xs text-muted-foreground">{row.original.relationship}</p>
       </div>
     ),
   },
@@ -23,22 +23,15 @@ export const customerColumns: ColumnDef<Customer>[] = [
     cell: ({ row }) => <StatusBadge status={row.getValue("status")} />,
   },
   {
-    accessorKey: "orders",
-    header: ({ column }) => <DataTableColumnHeader column={column} title="Orders" />,
-  },
-  {
-    accessorKey: "spent",
+    accessorKey: "birthYear",
     header: ({ column }) => (
-      <DataTableColumnHeader column={column} title="Lifetime value" />
+      <DataTableColumnHeader column={column} title="Birth year" />
     ),
-    cell: ({ row }) =>
-      new Intl.NumberFormat("en-US", {
-        style: "currency",
-        currency: "USD",
-      }).format(row.getValue("spent")),
   },
   {
-    accessorKey: "joinedAt",
-    header: ({ column }) => <DataTableColumnHeader column={column} title="Joined" />,
+    accessorKey: "birthPlace",
+    header: ({ column }) => (
+      <DataTableColumnHeader column={column} title="Birthplace" />
+    ),
   },
 ];

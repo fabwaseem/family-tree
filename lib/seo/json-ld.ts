@@ -48,20 +48,21 @@ export function getWebApplicationJsonLd() {
     name: siteConfig.name,
     url: siteConfig.url,
     description: siteConfig.description,
-    applicationCategory: "BusinessApplication",
+    applicationCategory: "LifestyleApplication",
     operatingSystem: "Any",
     browserRequirements: "Requires JavaScript",
     offers: {
       "@type": "Offer",
       price: "0",
       priceCurrency: "USD",
-      description: "Free trial available",
+      description: "Free plan available",
     },
     featureList: [
-      "Commerce dashboard",
-      "Product analytics",
-      "Team collaboration",
-      "Enterprise security",
+      "Visual family tree builder",
+      "Family member profiles",
+      "Photo and story attachments",
+      "Collaborative editing",
+      "Privacy controls",
     ],
   };
 }

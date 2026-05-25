@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { HouseLineIcon, RocketLaunchIcon } from "@phosphor-icons/react";
+import { HouseLineIcon, TreeStructureIcon } from "@phosphor-icons/react";
 
 import { SidebarNavMenu } from "@/components/dashboard/sidebar-nav-menu";
 import {
@@ -38,7 +38,7 @@ export function AppSidebar() {
               render={<Link href="/dashboard" />}
             >
               <span className="flex size-8 shrink-0 items-center justify-center rounded-lg bg-primary text-primary-foreground">
-                <RocketLaunchIcon className="size-4" weight="fill" />
+                <TreeStructureIcon className="size-4" weight="fill" />
               </span>
               <div className="grid flex-1 text-left text-sm leading-tight">
                 <span className="truncate font-semibold">{dashboardBrand.name}</span>

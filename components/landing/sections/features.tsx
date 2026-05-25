@@ -1,11 +1,11 @@
 "use client";
 
 import {
-  ChartLineUpIcon,
+  BookOpenIcon,
   CloudArrowUpIcon,
-  GearSixIcon,
-  LightningIcon,
+  MagnifyingGlassIcon,
   ShieldCheckIcon,
+  TreeStructureIcon,
   UsersThreeIcon,
   type Icon,
 } from "@phosphor-icons/react";
@@ -13,9 +13,9 @@ import {
 import { HoverLift, MotionItem, Stagger } from "../motion";
 import { SectionHeader } from "../section-header";
 
-const sectionTitle = "Everything you need, out of the box";
+const sectionTitle = "Everything you need to preserve your legacy";
 const sectionDescription =
-  "Stop wiring boilerplate. Start with a production-ready foundation and focus on what makes your product unique.";
+  "From building your first tree to uncovering deep family connections, Kinora gives you the tools to document and share your heritage.";
 
 const features: {
   icon: Icon;
@@ -23,40 +23,40 @@ const features: {
   description: string;
 }[] = [
   {
-    icon: ShieldCheckIcon,
-    title: "Authentication",
+    icon: TreeStructureIcon,
+    title: "Visual tree builder",
     description:
-      "Better Auth with email/password, Google OAuth, rate limiting, and session management — ready to go.",
-  },
-  {
-    icon: ChartLineUpIcon,
-    title: "Dashboard & analytics",
-    description:
-      "Commerce dashboard with sidebar navigation, data tables, charts, and stat cards.",
-  },
-  {
-    icon: LightningIcon,
-    title: "Next.js 16 App Router",
-    description:
-      "Server components, Turbopack, route protection via proxy, error boundaries at every level.",
+      "Build beautiful, interactive family trees with drag-and-drop simplicity. See your lineage come to life.",
   },
   {
     icon: UsersThreeIcon,
-    title: "Landing page",
+    title: "Unlimited family members",
     description:
-      "8 beautifully crafted sections with Framer Motion animations, dark mode, and mobile-first design.",
+      "Add parents, siblings, spouses, children, and extended relatives. No limits on how large your tree can grow.",
+  },
+  {
+    icon: BookOpenIcon,
+    title: "Family stories & memories",
+    description:
+      "Attach photos, documents, and written stories to any family member. Preserve the moments that matter.",
+  },
+  {
+    icon: MagnifyingGlassIcon,
+    title: "Smart search & discovery",
+    description:
+      "Quickly find relatives, trace lineage paths, and discover connections you never knew existed.",
   },
   {
     icon: CloudArrowUpIcon,
-    title: "Database & ORM",
+    title: "Cloud sync & sharing",
     description:
-      "Prisma ORM with PostgreSQL, migrations, seed script, and type-safe queries.",
+      "Your family tree is safely stored in the cloud. Invite relatives to collaborate and contribute.",
   },
   {
-    icon: GearSixIcon,
-    title: "DX tooling",
+    icon: ShieldCheckIcon,
+    title: "Privacy & security",
     description:
-      "ESLint, Prettier, Husky, commitlint, Knip, Playwright e2e tests, and GitHub Actions CI.",
+      "Your family data is private by default. Granular sharing controls let you decide who sees what.",
   },
 ];
 

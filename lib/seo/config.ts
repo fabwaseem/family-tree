@@ -5,33 +5,33 @@ const siteUrl = (
 ).replace(/\/$/, "");
 
 export const siteConfig = {
-  name: "LaunchKit",
-  tagline: "Open-source Next.js SaaS starter",
+  name: "Kinora",
+  tagline: "Map your roots, connect your family",
   description:
-    "LaunchKit is a free, open-source Next.js SaaS starter with authentication, dashboard, landing page, Prisma ORM, and production-ready tooling — everything you need to ship your SaaS faster.",
+    "Kinora is a modern family tree app that helps you build, visualize, and share your family history. Capture stories, preserve memories, and connect generations — all in one beautiful workspace.",
   url: siteUrl,
   locale: "en_US",
   language: "en",
   defaultOgImage: "/opengraph-image",
   logoPath: "/opengraph-image",
   keywords: [
-    "Next.js starter",
-    "SaaS boilerplate",
-    "open source",
-    "Next.js template",
-    "React starter kit",
-    "TypeScript",
-    "Prisma",
-    "Better Auth",
-    "shadcn/ui",
-    "LaunchKit",
+    "family tree",
+    "genealogy",
+    "family history",
+    "ancestry",
+    "family tree builder",
+    "heritage",
+    "pedigree chart",
+    "family connections",
+    "genealogy app",
+    "Kinora",
   ],
   links: {
     twitter: "https://twitter.com/fabwaseeem",
-    github: "https://github.com/fabwaseem/nextjs-saas-starter",
+    github: "https://github.com/fabwaseem/kinora",
   },
   contact: {
-    email: "support@launchkit.app",
+    email: "support@kinora.app",
     type: "customer support",
   },
   theme: {
@@ -44,7 +44,7 @@ export const siteConfig = {
     bing: process.env.NEXT_PUBLIC_BING_VERIFICATION,
   },
   creator: {
-    name: "LaunchKit",
+    name: "Kinora",
     url: siteUrl,
   },
 } as const;

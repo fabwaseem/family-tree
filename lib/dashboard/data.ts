@@ -1,240 +1,125 @@
-export type OrderStatus =
-  | "pending"
-  | "processing"
-  | "shipped"
-  | "delivered"
-  | "cancelled";
+export type MemberStatus = "living" | "deceased";
 
-export type ProductStatus = "active" | "draft" | "archived";
-
-export type Order = {
-  id: string;
-  customer: string;
-  email: string;
-  total: number;
-  items: number;
-  status: OrderStatus;
-  createdAt: string;
-};
-
-export type Product = {
+export type FamilyMember = {
   id: string;
   name: string;
-  sku: string;
-  category: string;
-  price: number;
-  stock: number;
-  status: ProductStatus;
-  updatedAt: string;
+  relationship: string;
+  birthYear: number;
+  birthPlace: string;
+  status: MemberStatus;
+  addedAt: string;
 };
 
-export type Customer = {
+export type RecentActivity = {
   id: string;
-  name: string;
-  email: string;
-  orders: number;
-  spent: number;
-  joinedAt: string;
-  status: "active" | "inactive";
+  member: string;
+  action: string;
+  detail: string;
+  date: string;
 };
 
 export const overviewStats = [
-  { label: "Revenue", value: "$48,290", change: "+12.4%", trend: "up" as const },
-  { label: "Orders", value: "1,284", change: "+8.1%", trend: "up" as const },
-  { label: "Customers", value: "892", change: "+3.2%", trend: "up" as const },
-  { label: "Conversion", value: "3.8%", change: "-0.4%", trend: "down" as const },
+  { label: "Members", value: "147", change: "+8", trend: "up" as const },
+  { label: "Generations", value: "6", change: "+1", trend: "up" as const },
+  { label: "Photos", value: "342", change: "+24", trend: "up" as const },
+  { label: "Stories", value: "58", change: "+5", trend: "up" as const },
 ];
 
-export const revenueChartData = [
-  { month: "Jan", revenue: 4200, orders: 320 },
-  { month: "Feb", revenue: 5100, orders: 380 },
-  { month: "Mar", revenue: 4800, orders: 350 },
-  { month: "Apr", revenue: 6200, orders: 440 },
-  { month: "May", revenue: 7100, orders: 510 },
-  { month: "Jun", revenue: 6800, orders: 490 },
+export const growthChartData = [
+  { month: "Jan", members: 42, stories: 12 },
+  { month: "Feb", members: 58, stories: 18 },
+  { month: "Mar", members: 71, stories: 24 },
+  { month: "Apr", members: 96, stories: 35 },
+  { month: "May", members: 128, stories: 48 },
+  { month: "Jun", members: 147, stories: 58 },
 ];
 
-export const orders: Order[] = [
+export const familyMembers: FamilyMember[] = [
   {
-    id: "ORD-1042",
-    customer: "Sarah Chen",
-    email: "sarah@nexuslabs.io",
-    total: 248.5,
-    items: 3,
-    status: "processing",
-    createdAt: "2026-05-24T09:12:00Z",
+    id: "MBR-001",
+    name: "Margaret Chen",
+    relationship: "Grandmother",
+    birthYear: 1942,
+    birthPlace: "Taipei, Taiwan",
+    status: "deceased",
+    addedAt: "2026-05-24T09:12:00Z",
   },
   {
-    id: "ORD-1041",
-    customer: "Marcus Webb",
-    email: "marcus@flowstack.dev",
-    total: 1299.0,
-    items: 1,
-    status: "shipped",
-    createdAt: "2026-05-24T08:45:00Z",
+    id: "MBR-002",
+    name: "David Chen",
+    relationship: "Father",
+    birthYear: 1968,
+    birthPlace: "San Francisco, CA",
+    status: "living",
+    addedAt: "2026-05-24T08:45:00Z",
   },
   {
-    id: "ORD-1040",
-    customer: "Elena Rodriguez",
-    email: "elena@vaultify.com",
-    total: 89.99,
-    items: 2,
-    status: "delivered",
-    createdAt: "2026-05-23T18:20:00Z",
+    id: "MBR-003",
+    name: "Maria Rodriguez",
+    relationship: "Mother",
+    birthYear: 1970,
+    birthPlace: "Mexico City, Mexico",
+    status: "living",
+    addedAt: "2026-05-23T18:20:00Z",
   },
   {
-    id: "ORD-1039",
-    customer: "James Okonkwo",
-    email: "james@bright.co",
-    total: 456.75,
-    items: 5,
-    status: "pending",
-    createdAt: "2026-05-23T14:05:00Z",
+    id: "MBR-004",
+    name: "James Chen",
+    relationship: "Grandfather",
+    birthYear: 1938,
+    birthPlace: "Taipei, Taiwan",
+    status: "deceased",
+    addedAt: "2026-05-23T14:05:00Z",
   },
   {
-    id: "ORD-1038",
-    customer: "Priya Sharma",
-    email: "priya@orbitmail.com",
-    total: 72.0,
-    items: 1,
-    status: "cancelled",
-    createdAt: "2026-05-23T11:30:00Z",
+    id: "MBR-005",
+    name: "Sofia Chen-Rodriguez",
+    relationship: "Sister",
+    birthYear: 1998,
+    birthPlace: "Los Angeles, CA",
+    status: "living",
+    addedAt: "2026-05-23T11:30:00Z",
   },
   {
-    id: "ORD-1037",
-    customer: "Tom Bradley",
-    email: "tom@craftworks.io",
-    total: 312.4,
-    items: 4,
-    status: "delivered",
-    createdAt: "2026-05-22T16:55:00Z",
-  },
-];
-
-export const products: Product[] = [
-  {
-    id: "PRD-001",
-    name: "Pro Workspace Plan",
-    sku: "LCH-PRO-01",
-    category: "Subscription",
-    price: 49,
-    stock: 9999,
-    status: "active",
-    updatedAt: "2026-05-20",
-  },
-  {
-    id: "PRD-002",
-    name: "Analytics Add-on",
-    sku: "LCH-ANA-02",
-    category: "Add-on",
-    price: 19,
-    stock: 9999,
-    status: "active",
-    updatedAt: "2026-05-18",
-  },
-  {
-    id: "PRD-003",
-    name: "Enterprise Suite",
-    sku: "LCH-ENT-03",
-    category: "Subscription",
-    price: 299,
-    stock: 500,
-    status: "active",
-    updatedAt: "2026-05-15",
-  },
-  {
-    id: "PRD-004",
-    name: "Legacy Starter",
-    sku: "LCH-STR-04",
-    category: "Subscription",
-    price: 9,
-    stock: 0,
-    status: "archived",
-    updatedAt: "2026-04-02",
-  },
-  {
-    id: "PRD-005",
-    name: "API Credits Pack",
-    sku: "LCH-API-05",
-    category: "Credits",
-    price: 99,
-    stock: 1200,
-    status: "draft",
-    updatedAt: "2026-05-22",
+    id: "MBR-006",
+    name: "Carlos Rodriguez",
+    relationship: "Uncle",
+    birthYear: 1965,
+    birthPlace: "Mexico City, Mexico",
+    status: "living",
+    addedAt: "2026-05-22T16:55:00Z",
   },
 ];
 
-export const customers: Customer[] = [
+export const recentActivity: RecentActivity[] = [
   {
-    id: "CUS-201",
-    name: "Sarah Chen",
-    email: "sarah@nexuslabs.io",
-    orders: 24,
-    spent: 4820,
-    joinedAt: "2025-11-03",
-    status: "active",
+    id: "ACT-01",
+    member: "Sarah Chen",
+    action: "Added family member",
+    detail: "Added Margaret Chen (grandmother)",
+    date: "2026-05-24",
   },
   {
-    id: "CUS-202",
-    name: "Marcus Webb",
-    email: "marcus@flowstack.dev",
-    orders: 18,
-    spent: 3290,
-    joinedAt: "2025-12-14",
-    status: "active",
+    id: "ACT-02",
+    member: "Marcus Webb",
+    action: "Uploaded photos",
+    detail: "12 photos added to Webb family album",
+    date: "2026-05-23",
   },
   {
-    id: "CUS-203",
-    name: "Elena Rodriguez",
-    email: "elena@vaultify.com",
-    orders: 31,
-    spent: 7150,
-    joinedAt: "2025-08-21",
-    status: "active",
-  },
-  {
-    id: "CUS-204",
-    name: "James Okonkwo",
-    email: "james@bright.co",
-    orders: 6,
-    spent: 890,
-    joinedAt: "2026-02-10",
-    status: "inactive",
+    id: "ACT-03",
+    member: "Elena Rodriguez",
+    action: "Wrote a story",
+    detail: '"How Grandpa came to America"',
+    date: "2026-05-22",
   },
 ];
 
-export const promotions = [
-  {
-    id: "PROMO-01",
-    name: "Summer Launch 20%",
-    code: "SUMMER20",
-    discount: "20%",
-    status: "active" as const,
-    uses: 142,
-    endsAt: "2026-06-30",
-  },
-  {
-    id: "PROMO-02",
-    name: "First Order",
-    code: "WELCOME10",
-    discount: "$10",
-    status: "active" as const,
-    uses: 890,
-    endsAt: "2026-12-31",
-  },
-  {
-    id: "PROMO-03",
-    name: "Enterprise Trial",
-    code: "ENT30",
-    discount: "30 days",
-    status: "scheduled" as const,
-    uses: 0,
-    endsAt: "2026-07-15",
-  },
-];
-
-export const inventoryAlerts = [
-  { sku: "LCH-STR-04", name: "Legacy Starter", stock: 0, threshold: 10 },
-  { sku: "LCH-API-05", name: "API Credits Pack", stock: 1200, threshold: 500 },
-  { sku: "LCH-ENT-03", name: "Enterprise Suite", stock: 500, threshold: 200 },
+export const generationBreakdown = [
+  { generation: "1st (Great-grandparents)", count: 8, decade: "1900s–1920s" },
+  { generation: "2nd (Grandparents)", count: 16, decade: "1930s–1950s" },
+  { generation: "3rd (Parents)", count: 32, decade: "1960s–1980s" },
+  { generation: "4th (You)", count: 48, decade: "1980s–2000s" },
+  { generation: "5th (Children)", count: 28, decade: "2000s–2020s" },
+  { generation: "6th (Grandchildren)", count: 15, decade: "2020s+" },
 ];

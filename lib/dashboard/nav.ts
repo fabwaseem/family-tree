@@ -1,10 +1,9 @@
 import {
   ChartLineUpIcon,
   GearSixIcon,
-  PackageIcon,
-  ReceiptIcon,
-  ShoppingCartIcon,
   SquaresFourIcon,
+  TreeStructureIcon,
+  UsersThreeIcon,
   type Icon,
 } from "@phosphor-icons/react";
 
@@ -30,31 +29,14 @@ export const dashboardNav: DashboardNavGroup[] = [
   {
     items: [
       { title: "Overview", href: "/dashboard", icon: SquaresFourIcon },
-      { title: "Analytics", href: "/dashboard/analytics", icon: ChartLineUpIcon },
+      { title: "Family Tree", href: "/dashboard/tree", icon: TreeStructureIcon },
+      { title: "Members", href: "/dashboard/members", icon: UsersThreeIcon },
     ],
   },
   {
-    label: "Commerce",
+    label: "Insights",
     items: [
-      {
-        title: "Catalog",
-        icon: PackageIcon,
-        items: [
-          { title: "Products", href: "/dashboard/products" },
-          { title: "Inventory", href: "/dashboard/inventory" },
-        ],
-      },
-      {
-        title: "Sales",
-        icon: ReceiptIcon,
-        badge: "12",
-        items: [
-          { title: "Orders", href: "/dashboard/orders" },
-          { title: "Customers", href: "/dashboard/customers" },
-          { title: "Promotions", href: "/dashboard/promotions" },
-        ],
-      },
-      { title: "Checkout", href: "/dashboard/checkout", icon: ShoppingCartIcon },
+      { title: "Analytics", href: "/dashboard/analytics", icon: ChartLineUpIcon },
     ],
   },
   {
@@ -74,8 +56,8 @@ export const dashboardNav: DashboardNavGroup[] = [
 ];
 
 export const dashboardBrand = {
-  name: "LaunchKit",
-  plan: "Commerce",
+  name: "Kinora",
+  plan: "Family Tree",
 };
 
 export function isNavPathActive(pathname: string, href: string) {

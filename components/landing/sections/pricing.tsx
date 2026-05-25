@@ -9,58 +9,56 @@ import { cn } from "@/lib/utils";
 import { HoverLift, MotionItem, Stagger } from "../motion";
 import { SectionHeader } from "../section-header";
 
-const sectionTitle = "Free and open source";
+const sectionTitle = "Plans for every family";
 const sectionDescription =
-  "LaunchKit is MIT licensed. Use it for personal projects, startups, or enterprise apps.";
-
-const repoUrl = "https://github.com/fabwaseem/nextjs-saas-starter";
+  "Start free and upgrade as your family tree grows. No credit card required.";
 
 const plans = [
   {
-    name: "Starter",
-    description: "Everything you need to launch your SaaS.",
-    price: "Free",
-    period: "",
+    name: "Free",
+    description: "Perfect for getting started with your family tree.",
+    price: "$0",
+    period: "/forever",
     features: [
-      "Next.js 16 App Router",
-      "Auth (email + Google OAuth)",
-      "Dashboard with charts & tables",
-      "Landing page (8 sections)",
-      "Prisma + PostgreSQL",
-      "SEO, dark mode, a11y",
+      "Up to 50 family members",
+      "Visual tree builder",
+      "Basic search & filters",
+      "Photo attachments",
+      "Export as PDF",
+      "Community support",
     ],
-    cta: { label: "Clone the repo", href: repoUrl },
+    cta: { label: "Get started free", href: "/register" },
   },
   {
-    name: "Pro template",
-    description: "Premium features for serious products.",
-    price: "Soon",
-    period: "",
+    name: "Family",
+    description: "For families who want to go deeper.",
+    price: "$9",
+    period: "/month",
     highlighted: true,
     features: [
-      "Everything in Starter",
-      "Multi-tenancy & teams",
-      "Stripe billing integration",
-      "Email templates (Resend)",
-      "Admin panel",
+      "Unlimited family members",
+      "Collaborative editing",
+      "Story & document uploads",
+      "Smart relationship discovery",
       "Priority support",
+      "Advanced privacy controls",
     ],
-    cta: { label: "Join waitlist", href: "#" },
+    cta: { label: "Start free trial", href: "/register" },
   },
   {
-    name: "Custom",
-    description: "Need something tailored to your stack?",
-    price: "Let's talk",
-    period: "",
+    name: "Heritage",
+    description: "For genealogy enthusiasts and large families.",
+    price: "$24",
+    period: "/month",
     features: [
-      "Custom integrations",
-      "White-label setup",
-      "Architecture review",
+      "Everything in Family",
+      "Multiple family trees",
+      "DNA integration (coming soon)",
+      "Historical record hints",
+      "Custom family website",
       "Dedicated support",
-      "Training & onboarding",
-      "SLA guarantee",
     ],
-    cta: { label: "Get in touch", href: "#" },
+    cta: { label: "Start free trial", href: "/register" },
   },
 ];
 

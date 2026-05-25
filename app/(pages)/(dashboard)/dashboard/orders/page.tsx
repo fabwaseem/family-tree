@@ -1,26 +1,33 @@
 import { PageHeader } from "@/components/dashboard/page-header";
-import { orderColumns } from "@/components/dashboard/tables/order-columns";
-import { DataTable } from "@/components/data-table/data-table";
-import { Button } from "@/components/ui/button";
-import { orders } from "@/lib/dashboard/data";
-import { getDashboardMetadata } from "@/lib/seo/pages";
-
-export const metadata = getDashboardMetadata("orders");
+import {
+  Card,
+  CardContent,
+  CardDescription,
+  CardHeader,
+  CardTitle,
+} from "@/components/ui/card";
 
 export default function OrdersPage() {
   return (
     <>
       <PageHeader
-        title="Orders"
-        description="Manage and fulfill customer orders."
-        actions={<Button>Export</Button>}
+        title="Activity log"
+        description="View recent changes to your family tree."
       />
-      <DataTable
-        columns={orderColumns}
-        data={orders}
-        searchKey="customer"
-        searchPlaceholder="Search customers…"
-      />
+      <Card>
+        <CardHeader>
+          <CardTitle>Coming soon</CardTitle>
+          <CardDescription>
+            The activity log will show a detailed timeline of all changes made to your
+            family tree.
+          </CardDescription>
+        </CardHeader>
+        <CardContent>
+          <p className="text-sm text-muted-foreground">
+            This feature is under development.
+          </p>
+        </CardContent>
+      </Card>
     </>
   );
 }

@@ -13,11 +13,11 @@ export default function Icon() {
         alignItems: "center",
         justifyContent: "center",
         borderRadius: 8,
-        background: "#7c3aed",
+        background: "#16a34a",
         fontSize: 18,
       }}
     >
-      🚀
+      🌳
     </div>,
     { ...size },
   );

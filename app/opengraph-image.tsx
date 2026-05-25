@@ -16,7 +16,7 @@ export default function OpenGraphImage() {
         flexDirection: "column",
         justifyContent: "space-between",
         padding: 72,
-        background: "linear-gradient(135deg, #09090b 0%, #18181b 45%, #3b0764 100%)",
+        background: "linear-gradient(135deg, #09090b 0%, #18181b 45%, #14532d 100%)",
         color: "#fafafa",
         fontFamily: "system-ui, sans-serif",
       }}
@@ -35,14 +35,14 @@ export default function OpenGraphImage() {
             width: 56,
             height: 56,
             borderRadius: 16,
-            background: "#7c3aed",
+            background: "#16a34a",
             display: "flex",
             alignItems: "center",
             justifyContent: "center",
             fontSize: 30,
           }}
         >
-          🚀
+          🌳
         </div>
         {siteConfig.name}
       </div>

@@ -6,7 +6,7 @@ import { createPageMetadata } from "@/lib/seo/metadata";
 
 export const metadata = createPageMetadata({
   title: "Dashboard",
-  description: "LaunchKit commerce dashboard for managing your store.",
+  description: "Kinora dashboard for managing your family tree.",
   path: "/dashboard",
   noIndex: true,
 });

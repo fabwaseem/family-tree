@@ -17,22 +17,22 @@ export const teamMembers: TeamMember[] = [
   {
     id: "1",
     name: "Sarah Chen",
-    email: "sarah@launchkit.app",
+    email: "sarah@kinora.app",
     role: "Owner",
     status: "active",
   },
   {
     id: "2",
     name: "Marcus Webb",
-    email: "marcus@launchkit.app",
-    role: "Admin",
+    email: "marcus@kinora.app",
+    role: "Editor",
     status: "active",
   },
   {
     id: "3",
     name: "Elena Rodriguez",
-    email: "elena@launchkit.app",
-    role: "Support",
+    email: "elena@kinora.app",
+    role: "Viewer",
     status: "active",
   },
 ];

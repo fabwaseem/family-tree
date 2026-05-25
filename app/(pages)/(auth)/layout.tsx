@@ -4,7 +4,7 @@ import { createPageMetadata } from "@/lib/seo/metadata";
 
 export const metadata = createPageMetadata({
   title: "Account",
-  description: "Sign in or create your LaunchKit account.",
+  description: "Sign in or create your Kinora account.",
   noIndex: true,
 });
 

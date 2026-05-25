@@ -1,18 +1,16 @@
 "use client";
 
 import Link from "next/link";
-import { ArrowRightIcon, GithubLogoIcon } from "@phosphor-icons/react";
+import { ArrowRightIcon, TreeStructureIcon } from "@phosphor-icons/react";
 
 import { Button } from "@/components/ui/button";
 import { FadeInUp } from "../motion";
 
-const repoUrl = "https://github.com/fabwaseem/nextjs-saas-starter";
-
-const title = "Stop building boilerplate. Start building your product.";
+const title = "Every family has a story worth preserving.";
 const description =
-  "Clone the repo, customize, and deploy. LaunchKit is free, open source, and MIT licensed.";
-const primaryCta = { label: "Get started", href: "/register" };
-const secondaryCta = { label: "Star on GitHub", href: repoUrl };
+  "Start building your family tree today — it's free, easy, and your future generations will thank you.";
+const primaryCta = { label: "Start your tree", href: "/register" };
+const secondaryCta = { label: "See how it works", href: "#how-it-works" };
 
 export function CtaSection() {
   return (
@@ -46,15 +44,9 @@ export function CtaSection() {
                   variant="outline"
                   className="h-11 w-full sm:w-auto"
                   nativeButton={false}
-                  render={
-                    <a
-                      href={secondaryCta.href}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    />
-                  }
+                  render={<Link href={secondaryCta.href} />}
                 >
-                  <GithubLogoIcon className="size-5 shrink-0" weight="fill" />
+                  <TreeStructureIcon className="size-5 shrink-0" weight="duotone" />
                   {secondaryCta.label}
                 </Button>
               </div>

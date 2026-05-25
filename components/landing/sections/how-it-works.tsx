@@ -3,27 +3,28 @@
 import { FadeInUp, MotionItem, Stagger } from "../motion";
 import { SectionHeader } from "../section-header";
 
-const sectionTitle = "Up and running in minutes";
-const sectionDescription = "Three steps from clone to production.";
+const sectionTitle = "Start your family tree in minutes";
+const sectionDescription =
+  "Three simple steps to begin preserving your family history.";
 
 const steps = [
   {
     step: "01",
-    title: "Clone & install",
+    title: "Create your account",
     description:
-      "Fork the repo, run npm install, and copy the .env.example. Your dev server is ready in seconds.",
+      "Sign up for free and start building your family tree immediately. No credit card required.",
   },
   {
     step: "02",
-    title: "Customize & build",
+    title: "Add family members",
     description:
-      "Swap the landing copy, add your Prisma models, wire up your business logic. Everything is yours to own.",
+      "Start with yourself and branch out. Add parents, siblings, and relatives with photos, stories, and key dates.",
   },
   {
     step: "03",
-    title: "Deploy & ship",
+    title: "Share & collaborate",
     description:
-      "Push to Vercel, Docker, or any Node.js host. CI, migrations, and health checks are already configured.",
+      "Invite family members to contribute their own stories and connections. Watch your tree grow together.",
   },
 ];
 

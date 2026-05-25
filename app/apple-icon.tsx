@@ -13,11 +13,11 @@ export default function AppleIcon() {
         alignItems: "center",
         justifyContent: "center",
         borderRadius: 36,
-        background: "linear-gradient(135deg, #7c3aed 0%, #3b0764 100%)",
+        background: "linear-gradient(135deg, #16a34a 0%, #14532d 100%)",
         fontSize: 96,
       }}
     >
-      🚀
+      🌳
     </div>,
     { ...size },
   );

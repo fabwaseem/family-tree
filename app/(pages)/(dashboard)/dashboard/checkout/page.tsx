@@ -8,25 +8,22 @@ import {
 } from "@/components/ui/card";
 import { Label } from "@/components/ui/label";
 import { Switch } from "@/components/ui/switch";
-import { getDashboardMetadata } from "@/lib/seo/pages";
 
-export const metadata = getDashboardMetadata("checkout");
-
-const checkoutSettings = [
+const privacySettings = [
   {
-    title: "Guest checkout",
-    description: "Allow customers to purchase without an account.",
-    enabled: true,
-  },
-  {
-    title: "Express payments",
-    description: "Enable Apple Pay and Google Pay at checkout.",
-    enabled: true,
-  },
-  {
-    title: "Abandoned cart emails",
-    description: "Send recovery emails after 1 hour of inactivity.",
+    title: "Public profile",
+    description: "Allow others to find and view your family tree.",
     enabled: false,
+  },
+  {
+    title: "Collaboration invites",
+    description: "Let family members invite others to contribute.",
+    enabled: true,
+  },
+  {
+    title: "Email notifications",
+    description: "Get notified when someone adds to or edits the tree.",
+    enabled: true,
   },
 ];
 
@@ -34,18 +31,18 @@ export default function CheckoutPage() {
   return (
     <>
       <PageHeader
-        title="Checkout"
-        description="Configure checkout flow and payment options."
+        title="Privacy & sharing"
+        description="Control who can see and edit your family tree."
       />
       <Card>
         <CardHeader>
-          <CardTitle>Checkout settings</CardTitle>
+          <CardTitle>Sharing settings</CardTitle>
           <CardDescription>
-            Sample configuration for your commerce storefront
+            Configure privacy and notification preferences
           </CardDescription>
         </CardHeader>
         <CardContent className="space-y-6">
-          {checkoutSettings.map((setting) => (
+          {privacySettings.map((setting) => (
             <div
               key={setting.title}
               className="flex items-center justify-between gap-4 rounded-lg border border-border p-4"

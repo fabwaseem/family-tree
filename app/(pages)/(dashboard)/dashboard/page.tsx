@@ -1,9 +1,8 @@
 import Link from "next/link";
 
-import { DynamicRevenueChart } from "@/components/dashboard/dynamic-revenue-chart";
+import { DynamicGrowthChart } from "@/components/dashboard/dynamic-growth-chart";
 import { PageHeader } from "@/components/dashboard/page-header";
 import { StatCard } from "@/components/dashboard/stat-card";
-import { StatusBadge } from "@/components/data-table/status-badge";
 import { Button } from "@/components/ui/button";
 import {
   Card,
@@ -20,22 +19,20 @@ import {
   TableHeader,
   TableRow,
 } from "@/components/ui/table";
-import { orders, overviewStats, revenueChartData } from "@/lib/dashboard/data";
+import { growthChartData, overviewStats, recentActivity } from "@/lib/dashboard/data";
 import { getDashboardMetadata } from "@/lib/seo/pages";
 
 export const metadata = getDashboardMetadata("overview");
 
 export default function DashboardOverviewPage() {
-  const recentOrders = orders.slice(0, 5);
-
   return (
     <>
       <PageHeader
         title="Overview"
-        description="Monitor store performance, revenue, and recent activity."
+        description="Your family tree at a glance — members, stories, and recent activity."
         actions={
-          <Button nativeButton={false} render={<Link href="/dashboard/orders" />}>
-            View all orders
+          <Button nativeButton={false} render={<Link href="/dashboard/members" />}>
+            View all members
           </Button>
         }
       />
@@ -49,44 +46,37 @@ export default function DashboardOverviewPage() {
       <div className="grid gap-6 lg:grid-cols-7">
         <Card className="lg:col-span-4">
           <CardHeader>
-            <CardTitle>Revenue</CardTitle>
-            <CardDescription>Monthly revenue for the last 6 months</CardDescription>
+            <CardTitle>Tree growth</CardTitle>
+            <CardDescription>Members and stories added over time</CardDescription>
           </CardHeader>
           <CardContent>
-            <DynamicRevenueChart data={revenueChartData} />
+            <DynamicGrowthChart data={growthChartData} />
           </CardContent>
         </Card>
 
         <Card className="lg:col-span-3">
           <CardHeader>
-            <CardTitle>Recent orders</CardTitle>
-            <CardDescription>Latest transactions from your store</CardDescription>
+            <CardTitle>Recent activity</CardTitle>
+            <CardDescription>Latest updates from your family</CardDescription>
           </CardHeader>
           <CardContent className="p-0">
             <Table>
               <TableHeader>
                 <TableRow>
-                  <TableHead>Order</TableHead>
-                  <TableHead>Status</TableHead>
-                  <TableHead className="text-right">Total</TableHead>
+                  <TableHead>Member</TableHead>
+                  <TableHead>Action</TableHead>
                 </TableRow>
               </TableHeader>
               <TableBody>
-                {recentOrders.map((order) => (
-                  <TableRow key={order.id}>
+                {recentActivity.map((activity) => (
+                  <TableRow key={activity.id}>
                     <TableCell>
-                      <div>
-                        <p className="font-medium">{order.id}</p>
-                        <p className="text-xs text-muted-foreground">
-                          {order.customer}
-                        </p>
-                      </div>
+                      <p className="font-medium">{activity.member}</p>
+                      <p className="text-xs text-muted-foreground">{activity.date}</p>
                     </TableCell>
                     <TableCell>
-                      <StatusBadge status={order.status} />
-                    </TableCell>
-                    <TableCell className="text-right font-medium">
-                      ${order.total.toFixed(2)}
+                      <p className="text-sm">{activity.action}</p>
+                      <p className="text-xs text-muted-foreground">{activity.detail}</p>
                     </TableCell>
                   </TableRow>
                 ))}

@@ -13,12 +13,12 @@ async function main() {
   console.log("Seeding database...");
 
   const demoUser = await prisma.user.upsert({
-    where: { email: "demo@launchkit.app" },
+    where: { email: "demo@kinora.app" },
     update: {},
     create: {
       id: "seed-user-001",
       name: "Demo User",
-      email: "demo@launchkit.app",
+      email: "demo@kinora.app",
       emailVerified: true,
     },
   });

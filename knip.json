@@ -1,0 +1,13 @@
+{
+  "$schema": "https://unpkg.com/knip@5/schema.json",
+  "project": ["**/*.{ts,tsx,mjs}"],
+  "ignore": ["prisma/migrations/**", "components/ui/**"],
+  "ignoreDependencies": ["shadcn", "tw-animate-css", "tailwindcss", "tsx"],
+  "ignoreBinaries": ["shadcn"],
+  "next": {
+    "entry": ["app/**/*.{ts,tsx}", "proxy.ts", "next.config.ts", "prisma.config.ts"]
+  },
+  "paths": {
+    "@/*": ["./*"]
+  }
+}

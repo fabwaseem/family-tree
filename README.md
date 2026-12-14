@@ -1,6 +1,6 @@
 # Kinora
 
-A modern family tree application that helps you build, visualize, and share your family history. Capture stories, preserve memories, and connect generations — all in one beautiful workspace.
+A Next.js 16 SaaS starter with a family-history product skin: marketing landing page, authentication and a dashboard shell. The dashboard screens run on sample data, so it is a front-end and auth foundation to build a family-tree product on, not a finished tree builder.
 
 ## Tech Stack
 
@@ -16,17 +16,13 @@ A modern family tree application that helps you build, visualize, and share your
 
 ## Features
 
-- Landing page with hero, features, pricing, testimonials, FAQ sections
-- Authentication (login, register, forgot/reset password, Google OAuth)
-- Dashboard with sidebar navigation, stats, charts, data tables
-- Visual family tree builder
-- Family member profiles with photos and stories
-- Collaborative editing with privacy controls
-- Route protection via proxy middleware
-- Full SEO setup (metadata, sitemap, robots.txt, OG images, JSON-LD, PWA manifest)
-- Error boundaries at every route group
-- Dark/light theme toggle
-- Accessibility (skip links, semantic HTML, keyboard navigation)
+- Landing page with hero, features, pricing, testimonials and FAQ sections
+- Authentication with Better Auth: email and password, Google OAuth, password reset, rate limiting
+- Dashboard shell with sidebar navigation, stat cards, charts and data tables (sample data)
+- Route protection through `proxy.ts`
+- SEO setup: metadata, sitemap, robots.txt, OG images, JSON-LD and a PWA manifest
+- Error boundaries at every route group, health check at `/api/health`
+- Dark and light theme, skip links and keyboard navigation
 
 ## Quick Start
 
@@ -39,8 +35,8 @@ A modern family tree application that helps you build, visualize, and share your
 
 ```bash
 # Clone the repository
-git clone <your-repo-url>
-cd kinora
+git clone https://github.com/fabwaseem/family-tree.git
+cd family-tree
 
 # Install dependencies
 npm install
@@ -156,4 +152,6 @@ Ensure all required environment variables are set in your hosting platform.
 
 ## License
 
-MIT
+MIT, see [LICENSE](LICENSE).
+
+Built by [Waseem Anjum](https://fabwaseem.com).
